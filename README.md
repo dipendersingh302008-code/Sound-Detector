@@ -1,30 +1,73 @@
-# Sound Detector — PCB Design
+# Sound Detector — Custom PCB Design
 
-A custom PCB designed to detect sound using a microphone and a custom designed Printed Circuit Board (PCB).
+A custom-designed sound detector PCB built around a microphone and an LM393 comparator circuit. The board is designed to detect sound signals and provide an output indication when the detected signal crosses a configured threshold.
 
 ## Demo Video
 
-▶️ [lapse link](https://www.youtube.com/watch?v=PWUpOuOhq_U)
+▶️ [Watch Project Demo](https://www.youtube.com/watch?v=PWUpOuOhq_U)
 
-## lapse link
+## Project Timelapse
 
-▶️ [lapse link](https://lapse.hackclub.com/timelapse/wapTY940EzJC)
+▶️ [View Hack Club Timelapse](https://lapse.hackclub.com/timelapse/wapTY940EzJC)
 
-## About Project
-this is sound detector ,if anyone need it so they can use it..
+## About the Project
 
-## how build physically
+Sound Detector is a custom PCB project designed to detect sound using a microphone and a comparator-based electronic circuit.
 
-1. Download the project files from this repo.
-2. Check `BOM.xlsx` and purchase the required components.
-3. Upload the Gerber files to a PCB manufacturer.
-4. Solder the components onto the fabricated PCB.
-5. Power the circuit and test sound detection.
+The PCB integrates a microphone, LM393 comparator, resistors, an LED indicator and connectors into a single board.
 
-## Working of sound detector
+The project demonstrates practical PCB design, electronic component selection, circuit development and hardware assembly.
 
-A microphone receives sound and converts it into an electrical signal. The circuit processes this signal, and a comparator based stage can indicate when the signal crosses a configured threshold.
-The actual detection threshold, operating voltage, and output behavior should be confirmed using the schematic and physical testing.
+## Why I Built This Project
+
+I wanted to build a sound detection circuit and learn how to design a custom PCB for a practical electronics application.
+
+Through this project, I explored microphone interfacing, comparator circuits, component selection, PCB layout and the hardware manufacturing process.
+
+## Working
+
+1. The microphone receives sound from the surrounding environment.
+2. It converts sound waves into an electrical signal.
+3. The circuit processes the microphone signal.
+4. The LM393 comparator compares the signal against a configured threshold.
+5. The output indication depends on the circuit configuration and detected sound level.
+
+
+## Hardware Components
+
+- Electret microphone (GMI9767P-52DB)
+- LM393 comparator
+- 10kΩ adjustable trimmer resistor
+- 10kΩ resistors
+- 150Ω resistor
+- 3mm LED
+- 2-pin terminal connectors
+
+## Bill of Materials (BOM)
+
+The following table lists the components used in the PCB design with reference prices from LCSC.
+
+| No. | Component | Quantity | LCSC Part Number | Unit Price (USD) | Total (USD) |
+|---|---|---:|---|---:|---:|
+| 1 | 3mm LED | 1 | Not specified | Pending | Pending |
+| 2 | Microphone GMI9767P-52DB | 1 | [C234023](https://www.lcsc.com/product-detail/C234023.html) | 0.2198 | 0.2198 |
+| 3 | 10kΩ Trimmer | 1 | [C118954](https://www.lcsc.com/product-detail/C118954.html) | 0.1908 | 0.1908 |
+| 4 | 10kΩ Resistor | 4 | [C25804](https://www.lcsc.com/product-detail/C25804.html) | 0.0027 | 0.0108 |
+| 5 | 150Ω Resistor | 1 | [C2907103](https://www.lcsc.com/product-detail/C2907103.html) | 0.0017 | 0.0017 |
+| 6 | LM393 Comparator | 1 | [C2878752](https://www.lcsc.com/product-detail/C2878752.html) | Pending | Pending |
+| 7 | 2-Pin Connector | 2 | [C424693](https://www.lcsc.com/product-detail/C424693.html) | 0.1853 | 0.3706 |
+
+**Verified component subtotal: $0.7937 USD**
+
+## How to Build Physically
+
+1. Download the project files from this repository.
+2. Open `BOM.csv` and identify the required components.
+3. Purchase the components according to the BOM.
+4. Upload the Gerber files to a PCB manufacturer.
+5. Order the fabricated PCB.
+6. Solder the components according to the schematic and PCB layout.
+7. Inspect the assembled board and test the sound detection circuit.
 
 ## Project Preview
 
@@ -40,9 +83,10 @@ The actual detection threshold, operating voltage, and output behavior should be
 
 ![Sound Detector Schematic](Images/sehematic.png)
 
+## Repository Contents
 
-## License
+- `BOM.csv` — Bill of Materials in CSV format.
+- PCB design files — Editable PCB source files.
+- Gerber files — PCB manufacturing files.
+- Images — PCB layout, schematic and 3D preview.
 
-No open-source license has been selected yet. Check the applicable ownership and licensing permissions before redistributing or manufacturing this design.
-
----
